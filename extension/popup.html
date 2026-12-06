@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BrowserSync</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand-mark">↕</div>
+        <div>
+          <h1>BrowserSync</h1>
+          <p id="device">Carregando dispositivo...</p>
+        </div>
+      </header>
+
+      <section class="connection" aria-live="polite">
+        <span id="connection-dot" class="dot"></span>
+        <strong id="connection-label">Verificando conexão...</strong>
+      </section>
+
+      <dl>
+        <div>
+          <dt>Último envio</dt>
+          <dd id="sent">Ainda não há envios</dd>
+        </div>
+        <div>
+          <dt>Último recebimento</dt>
+          <dd id="received">Ainda não há recebimentos</dd>
+        </div>
+        <div>
+          <dt>Última página</dt>
+          <dd id="url">Nenhuma página sincronizada</dd>
+        </div>
+      </dl>
+
+      <p id="error" class="error" hidden></p>
+      <div class="actions">
+        <button id="sync" type="button">Sincronizar agora</button>
+        <button id="refresh" type="button" class="secondary">Atualizar status</button>
+      </div>
+      <p class="hint">Abra uma página nova em qualquer navegador para testar.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

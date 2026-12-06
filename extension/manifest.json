@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "BrowserSync History",
+  "version": "1.0.0",
+  "description": "Sincroniza novos acessos do histórico entre navegadores Chromium.",
+  "permissions": [
+    "history",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.supabase.co/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "BrowserSync",
+    "default_popup": "popup.html"
+  }
+}

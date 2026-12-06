@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7f8;
+  color: #17313b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 320px;
+  margin: 0;
+  background: #f5f7f8;
+}
+
+main { padding: 18px; }
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 18px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 10px;
+  background: #0d7377;
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+h1 { margin: 0; font-size: 18px; letter-spacing: 0; }
+p { margin: 0; }
+
+#device {
+  max-width: 240px;
+  overflow: hidden;
+  color: #66808a;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.connection {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  border: 1px solid #d9e3e5;
+  border-radius: 8px;
+  background: white;
+  font-size: 13px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #9aaeb3;
+}
+
+.dot.connected { background: #15966f; }
+.dot.error { background: #d85b4f; }
+.dot.disconnected { background: #d59b32; }
+.dot.connecting { background: #4a9baa; }
+
+dl { margin: 14px 0; }
+
+dl div {
+  padding: 10px 0;
+  border-bottom: 1px solid #dfe7e8;
+}
+
+dt { color: #66808a; font-size: 11px; text-transform: uppercase; }
+dd { margin: 4px 0 0; overflow: hidden; font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+
+.error {
+  margin: 10px 0;
+  padding: 9px;
+  border-radius: 6px;
+  background: #fff0ee;
+  color: #9e372e;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.actions { display: grid; gap: 7px; }
+
+button {
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #17313b;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+button:hover { background: #0d7377; }
+.secondary { background: #dfe7e8; color: #17313b; }
+.secondary:hover { background: #cbdadc; }
+button:disabled { cursor: wait; opacity: .65; }
+.hint { margin-top: 11px; color: #66808a; font-size: 11px; line-height: 1.4; }

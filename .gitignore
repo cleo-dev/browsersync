@@ -1,0 +1,13 @@
+backend/.venv/
+backend/data/
+dist/
+__pycache__/
+*.pyc
+# Config real (URL e chave do Supabase) - fica so no PC; copie de config.example.js
+extension/config.js
+# Segredos e arquivos locais
+.env
+*.pem
+*.key
+.claude/
+CLAUDE.md
